@@ -1,0 +1,88 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #ece2cb;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo {
+    text-align: center;
+    margin-bottom: 100px;
+}
+
+.logo img {
+    width: 350px;
+    height: auto;
+    margin-top: 100px
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 80%;
+    max-width: 300px;
+}
+
+label {
+    color: #556b2f;
+    font-weight: bold;
+    margin-top: 10px;
+    font-size: 1.3em;
+}
+
+input[type="text"], 
+input[type="password"] {
+    width: 100%;
+    padding: 7px;
+    margin-top: 5px;
+    border: none;
+    border-radius: 20px;
+    text-align: center;
+    font-size: 1em;
+}
+
+.opcoes {
+    margin: 15px 0;
+    width: 100%;
+    display: flex;
+}
+
+.opcoes label {
+    font-weight: normal;
+    color: #556b2f;
+    display: flex;
+    align-items: center;
+    margin-bottom: 5px;
+}
+
+
+.botao {        /* Botoes Login e cadastrar*/
+    padding: 10px 30px;
+    background-color: #556b2f;
+    color: white;
+    font-size: 1.5em;
+    text-decoration: none;
+    border: none;
+    border-radius: 12px;
+    width: 300px;
+}
+
+.botao1 {
+    padding: 5px 5px;
+    color: rgb(245, 247, 245);
+    font-size: 1.2em;
+    text-decoration: none;
+    border: none;  
+}
+
+.botao:hover {
+    background-color: #445522;
+}

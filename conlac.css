@@ -1,0 +1,135 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #ece2cb;
+  font-family: Arial, sans-serif;
+}
+
+/* Cada container começa escondido */
+.container {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+/* Somente o ativo aparece */
+.container.ativo {
+  display: flex;
+  margin-top: 120px;
+}
+
+.logo-container {
+  text-align: center;
+  flex: 1;
+}
+
+.logo {
+  width: 400px;
+  height: auto;
+}
+
+.titulo {
+  font-size: 1em;
+  color: #556b2f;
+  font-weight: bold;
+  margin: 0;
+}
+
+input[type="text"],
+input[type="search"],
+select {
+  width: 100%;
+  max-width: 250px;
+  padding: 10px;
+  margin: 8px 0 20px 0;
+  border: none;
+  border-radius: 6px;
+  background-color: #b4b97b;
+  text-align: center;
+  font-size: 1.3em;
+  color: #333;
+}
+
+input::placeholder {
+  color: #333;
+  font-weight: bold;
+}
+
+.btn {
+  width: 200px;
+  padding: 10px;
+  margin: 6px 0;
+  background-color: #556b2f;
+  color: white;
+  font-size: 1.3em;
+  font-weight: bold;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+a {
+color: white;
+text-decoration: None;
+}
+.btn:hover {
+  background-color: #6a8235;
+}
+.topo {
+  position: fixed;              /* fixa no topo da tela */
+  top: 100px;                    /* distância do topo */
+  left: 50%;                    /* centraliza horizontalmente */
+  transform: translateX(-50%);  /* corrige o alinhamento central */
+  text-align: center;
+  z-index: 1000;                /* garante que fica acima do conteúdo */
+}
+.logo {
+  width: 300px;                 /* ajuste o tamanho conforme preferir */
+  height: auto;
+}
+
+#producao-consultas.container.ativo { /* Ajustes para centralização da tela de consultas */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  gap: 20px;
+  padding: 20px;
+  box-sizing: border-box;
+}
+/* Centraliza o formulário de busca */
+#producao-consultas form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  max-width: 300px;
+}
+
+input[type="date"] {
+  width: 100%;
+  max-width: 250px;
+  padding: 10px;
+  margin: 8px 0 20px 0;
+  border: none;
+  border-radius: 6px;
+  background-color: #b4b97b;
+  text-align: center;
+  font-size: 1.2em;
+  color: #333;
+  cursor: pointer;
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator {
+  filter: invert(30%);
+  cursor: pointer;
+}
+
+input[type="date"]:invalid::-webkit-datetime-edit {
+  color: #333;
+  font-weight: bold;
+}

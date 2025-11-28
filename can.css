@@ -1,0 +1,128 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #ece2cb;
+    font-family: Arial, sans-serif;
+}
+a{
+    color: #ece9e2;
+}
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    height: 80vh;
+    padding-top: 100px
+}
+
+.logo img {
+    width: 100px;
+    height: 100px;
+}
+
+.topo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.voltar {
+    font-size: 1.5em;
+    cursor: pointer;
+    color: #333;
+}
+
+.logo-container {
+    text-align: center;
+    flex: 1;
+}
+
+.logo {
+    width: 300px;
+    height: auto;
+    padding-bottom: 5px;
+    margin-top: 100px
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 300px;
+}
+
+.label {
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #333;
+}
+
+.animalb {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 15px;
+}
+
+.animalb label {
+    font-size: 1em;
+    color: #333;
+}
+
+
+
+input[type="text"], 
+input[type="date"] {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 6px;
+    background-color: #b4b97b;
+    text-align: center;
+    font-size: 1em;
+    color: #333;
+}
+
+input::placeholder {
+    color: #333;
+    font-weight: bold;
+}
+
+.botao {
+    align-self: flex-end;
+    padding: 8px 20px;
+    margin-top: 20px;
+    background-color: #556b2f;
+    color: white;
+    font-size: 1.2em;
+    font-weight: bold;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    box-shadow: 0px 3px 5px rgba(255, 255, 255, 0.3);
+    transition: background-color 0.3s ease;
+    width: 315px;
+}
+
+.botao:hover {
+    background-color: #445522;
+}
+.botoesVoltar{
+  width: 315px;
+  padding: 8px 20px;
+  margin: 6px 0;
+  margin-top: 20px;
+  background-color: #556b2f;
+  color: white;
+  font-size: 1.2em;
+  font-weight: bold;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  text-align: center;
+}
+ .botoesVoltar:hover{
+    background-color: #6a8235;
+ }
